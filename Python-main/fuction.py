@@ -62,3 +62,64 @@ from functools import reduce
 number =[1,2,3,4,5,6,7,8,9,10]
 sum_result =reduce(lambda x,y:x+y,number,0)
 print(result)
+
+def number(a,b,c,d,e):
+     return max (a,b,c,d,e)
+
+result=number(10,20,30,40,50)
+print("largest value:",result)
+
+
+def increment(n):
+ return lambda x: x + n
+add_5 = increment(5)
+print(add_5(10))
+
+count =10
+def abcf():
+    global count
+    count=count+1
+    print(count)
+
+
+abcf()
+
+count=10
+def abcd():
+    count=5
+    def defff():
+        nonlocal count
+        count=count+1
+        print(count)
+        defff()
+
+
+def abcd(*n):
+    print(n)
+
+    abcd(1,2,3,4,5,6,7,8,9,10,11,12,13)
+
+def abcde(*n):
+    sum(0)
+    for i in n:
+        sum+=i
+        return sum
+ 
+    abcd(abcde(1,2,3,4,5,6,7,8,9,10,11,12,13))
+
+def details(**a):
+    print(a)    
+    print(a.items())
+    for i,j in a.items():
+        print(i,j)
+details(name="john",age=36,place="pkd",state="kerala")
+
+
+def details(a,*arg,**kwargs):
+    print(a)
+    print(arg)
+    print(kwargs)
+
+
+details(1,2,3,4,5,6,7,8,9,name="john",age=67,place="pkd")   
+
