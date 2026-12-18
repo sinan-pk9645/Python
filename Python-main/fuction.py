@@ -123,3 +123,46 @@ def details(a,*arg,**kwargs):
 
 details(1,2,3,4,5,6,7,8,9,name="john",age=67,place="pkd")   
 
+def abcd(n):
+    odd_sum=0
+    even_sum=0
+    for i in range(1,n+1):
+        if i%2==0:
+            even_sum+=i
+
+    else :
+        odd_sum+=i
+    print("odd sum=",odd_sum)
+    print("even sum=",even_sum)    
+
+abcd(20)
+
+
+def factorial(n):
+ # Base case
+ if n == 0 or n == 1:
+  return 1
+ # Recursive case
+ else:
+  return n * factorial(n - 1)
+
+ print(factorial())
+
+
+def sum_list(lst):
+ # Base case
+ if not lst:
+   return 0
+ # Recursive case
+ else:
+   return lst[0] + sum_list(lst[1:])
+# Test the function
+print(sum_list([1, 2, 3, 4, 5]))
+
+def factorial (n):
+   fact=1
+   for i in range(1,n+1):
+      fact*=i 
+      return fact
+print(factorial(5))   
+
