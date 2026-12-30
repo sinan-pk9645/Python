@@ -39,6 +39,7 @@ plt.plot(x, y)
 plt.show()
 
 from bs4 import BeautifulSoup
+
 import requests
 page = requests.get("https://example.com")
 soup = BeautifulSoup(page.content, 'html.parser')
